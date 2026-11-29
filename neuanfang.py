@@ -1,0 +1,8 @@
+print("Wie heißt du?")
+Name=input()
+print("Was ist deine Lieblingszahl?")
+Lieblingszahl=input()
+print("Wie lange zockst du oder hörst du Musik unter der Woche? Gib eines von beiden in Stunden an")
+Mediennutzung=input()
+ERGEBNIS=int(Mediennutzung)+int(Lieblingszahl)
+print(Name,", dein Ergebnis lautet",ERGEBNIS)
