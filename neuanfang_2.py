@@ -6,5 +6,5 @@ Lieblingszahl=float(Lieblingszahl)
 print("Wie lange zockst du oder hörst du Musik unter der Woche? Gib eines von beiden in Stunden an")
 Mediennutzung=input()
 Mediennutzung=float(Mediennutzung)
-ERGEBNIS=float(Mediennutzung)*float(Lieblingszahl)
+ERGEBNIS=Mediennutzung*Lieblingszahl
 print(Name,", dein Ergebnis lautet",ERGEBNIS)
