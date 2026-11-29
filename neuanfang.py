@@ -7,4 +7,4 @@ print("Wie lange zockst du oder hörst du Musik unter der Woche? Gib eines von b
 Mediennutzung=input()
 Mediennutzung=float(Mediennutzung)
 ERGEBNIS=float(Mediennutzung)*float(Lieblingszahl)
-print(Name,", dein Ergebnis lautet",ERGEBNIS)
+print(f"{Name}, dein Ergebnis lautet {ERGEBNIS}")
