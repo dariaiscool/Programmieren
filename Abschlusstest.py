@@ -2,7 +2,7 @@ Name=input("Was ist dein Name?  ")
 XP=input("Was ist dein XP?  ")
 XP=float(XP)
 if XP<0:
-	print(f"Stopp! Dun willst mich doch nicht wahrhaftig veräppeln {Name} !? Gib eine Zahl über 0 ein! ")
+	print(f"Stopp! Du willst mich doch nicht wahrhaftig veräppeln {Name} !? Gib eine Zahl über 0 ein! ")
 
 elif XP>=0 and XP<=100:
 	print(f"{Name}, du Bronze-Noob...")
